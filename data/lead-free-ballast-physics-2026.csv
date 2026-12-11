@@ -1,0 +1,7 @@
+id,material,density_g_cm3,melting_point_c,eu_2026_2501_compliant,eu_cutoff,do_it_mold_fit
+tungsten,Sintered Tungsten (W-Ni-Fe ~95-97%),18.0,3422,True,Compliant (No Ban),Sintered/Brazed only (cannot pour in aluminum Do-It molds)
+lead,Lead (Pb Baseline),11.34,327.5,False,2029-12-03 (<=50g) / 2031-12-03 (>50g-1kg); 2027-06-03 retail/drop-off,Aluminum Do-It mold pourable (EU restricted)
+bismuth,Bismuth / Bi-Sn Alloy,9.78,271.4,True,Compliant (No Ban),Do-It aluminum mold pourable (preheat mold + oil-free degreased hook)
+steel,Carbon / Stainless Steel,7.85,1480,True,Compliant (No Ban),Machined / Stamped (Cheburashka & drop-shot weights)
+tin,Tin (Sn),7.31,231.9,True,Compliant (No Ban),Do-It aluminum mold pourable (soft finesse jigs)
+zinc,Zinc (Zn),7.14,419.5,True,Compliant (No Ban),Die-cast / high-temp mold (higher melt temp & shrinkage)

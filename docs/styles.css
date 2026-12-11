@@ -1,0 +1,625 @@
+
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: #0F172A; background: #F8FAFC; }
+.gh-nav { background: #160B36; border-bottom: 1px solid rgba(255,255,255,0.12); padding: 12px 0; }
+.gh-nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+.gh-brand { color: #FFFFFF; font-weight: 800; font-size: 15px; text-decoration: none; }
+.gh-links { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.gh-links a { color: #DDD6FE; text-decoration: none; font-size: 13px; font-weight: 600; }
+.gh-links a:hover { color: #FFFFFF; }
+.gh-lang-btn { background: rgba(255,255,255,0.14); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.28); border-radius: 8px; padding: 5px 11px; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+.gh-lang-btn:hover { background: rgba(255,255,255,0.24); }
+.gh-footer { background: #0F172A; color: #94A3B8; padding: 26px 0; font-size: 13px; text-align: center; }
+.gh-footer a { color: #C4B5FD; text-decoration: none; }
+
+/* KONA Softbait, Jig Head & Lead-Free Ballast Matcher (2026-12-11) */
+:root {
+  --ksjm-indigo: #3F208A;
+  --ksjm-indigo-dark: #251158;
+  --ksjm-indigo-soft: #F3F0FF;
+  --ksjm-teal: #0F766E;
+  --ksjm-teal-soft: #F0FDFA;
+  --ksjm-amber: #B45309;
+  --ksjm-amber-soft: #FFFBEB;
+  --ksjm-red: #B91C1C;
+  --ksjm-red-soft: #FEF2F2;
+  --ksjm-ink: #0F172A;
+  --ksjm-muted: #475569;
+  --ksjm-line: #E2E8F0;
+  --ksjm-bg: #F8FAFC;
+  --ksjm-white: #FFFFFF;
+}
+
+.ksjm-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* Hero */
+.ksjm-hero {
+  background: radial-gradient(840px 380px at 86% 12%, rgba(15, 118, 110, 0.32), transparent 65%),
+              linear-gradient(135deg, #160B36 0%, #2A145E 54%, #3F208A 100%);
+  color: #FFFFFF;
+  padding: 50px 0 44px;
+}
+.ksjm-eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #DDD6FE;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.ksjm-hero h1 {
+  margin: 0 0 12px;
+  font-size: clamp(26px, 3.8vw, 40px);
+  line-height: 1.15;
+  font-weight: 800;
+  color: #FFFFFF;
+  max-width: 880px;
+}
+.ksjm-hero-lead {
+  margin: 0 0 22px;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: #E2E8F0;
+  max-width: 800px;
+}
+.ksjm-hero-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.ksjm-stat {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 12px;
+  padding: 12px 15px;
+}
+.ksjm-stat strong {
+  display: block;
+  font-size: 18px;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+.ksjm-stat span {
+  display: block;
+  font-size: 12px;
+  color: #CBD5E1;
+  margin-top: 2px;
+}
+
+/* Main Workbench */
+.ksjm-main {
+  padding: 34px 0 48px;
+  background: var(--ksjm-bg);
+}
+.ksjm-workbench {
+  display: grid;
+  grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+  margin-bottom: 28px;
+}
+.ksjm-card {
+  background: var(--ksjm-white);
+  border: 1px solid var(--ksjm-line);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+}
+.ksjm-card-title {
+  margin: 0 0 16px;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--ksjm-ink);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* Controls */
+.ksjm-field {
+  margin-bottom: 18px;
+}
+.ksjm-field:last-child {
+  margin-bottom: 0;
+}
+.ksjm-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+  gap: 8px;
+}
+.ksjm-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ksjm-ink);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.ksjm-val-pill {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--ksjm-indigo);
+  background: var(--ksjm-indigo-soft);
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+.ksjm-range {
+  width: 100%;
+  accent-color: var(--ksjm-indigo);
+  cursor: pointer;
+  margin: 4px 0 10px;
+}
+.ksjm-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.ksjm-chip {
+  border: 1px solid var(--ksjm-line);
+  background: var(--ksjm-bg);
+  color: var(--ksjm-muted);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.ksjm-chip:hover {
+  border-color: var(--ksjm-indigo);
+  color: var(--ksjm-indigo);
+}
+.ksjm-chip.is-active {
+  background: var(--ksjm-indigo);
+  border-color: var(--ksjm-indigo);
+  color: #FFFFFF;
+}
+.ksjm-seg-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.ksjm-seg-grid--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.ksjm-seg {
+  border: 1.5px solid var(--ksjm-line);
+  background: var(--ksjm-white);
+  color: var(--ksjm-ink);
+  border-radius: 10px;
+  padding: 9px 10px;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.14s ease;
+  line-height: 1.25;
+}
+.ksjm-seg small {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--ksjm-muted);
+  margin-top: 2px;
+}
+.ksjm-seg:hover {
+  border-color: var(--ksjm-indigo);
+}
+.ksjm-seg.is-active {
+  border-color: var(--ksjm-indigo);
+  background: var(--ksjm-indigo-soft);
+  color: var(--ksjm-indigo-dark);
+}
+
+/* Blueprint Canvas */
+.ksjm-blueprint-box {
+  background: linear-gradient(180deg, #0B1426 0%, #111C33 100%);
+  border: 1px solid #1E293B;
+  border-radius: 14px;
+  padding: 14px 16px 12px;
+  margin-bottom: 18px;
+  color: #E2E8F0;
+}
+.ksjm-bp-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: #94A3B8;
+}
+.ksjm-bp-badge {
+  background: rgba(20, 184, 166, 0.18);
+  border: 1px solid rgba(45, 212, 191, 0.4);
+  color: #5EEAD4;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 11.5px;
+}
+#ksjm-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.ksjm-bp-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 8px;
+  font-size: 11.5px;
+  color: #CBD5E1;
+}
+.ksjm-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+/* Output Metrics & Matched SKU Cards */
+.ksjm-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.ksjm-kpi {
+  background: var(--ksjm-bg);
+  border: 1px solid var(--ksjm-line);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.ksjm-kpi span {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--ksjm-muted);
+  margin-bottom: 4px;
+}
+.ksjm-kpi strong {
+  display: block;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--ksjm-ink);
+}
+.ksjm-kpi small {
+  display: block;
+  font-size: 11.5px;
+  color: var(--ksjm-teal);
+  margin-top: 2px;
+  font-weight: 600;
+}
+
+.ksjm-alert {
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 14px;
+  border: 1px solid #FDE68A;
+  background: var(--ksjm-amber-soft);
+  color: #92400E;
+}
+.ksjm-alert--teal {
+  border-color: #99F6E4;
+  background: var(--ksjm-teal-soft);
+  color: #115E59;
+}
+
+.ksjm-sku-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.ksjm-sku-card {
+  border: 1.5px solid var(--ksjm-line);
+  border-radius: 12px;
+  padding: 14px;
+  background: var(--ksjm-white);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+.ksjm-sku-card--primary {
+  border-color: #C4B5FD;
+  background: #FAF8FF;
+}
+.ksjm-sku-kicker {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ksjm-indigo);
+}
+.ksjm-sku-code {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--ksjm-ink);
+  margin: 2px 0;
+}
+.ksjm-sku-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ksjm-muted);
+}
+.ksjm-utm-pill {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ksjm-teal);
+  background: var(--ksjm-teal-soft);
+  border: 1px solid #99F6E4;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+.ksjm-sku-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ksjm-btn-primary {
+  background: var(--ksjm-indigo);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 9px;
+  padding: 9px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.14s ease;
+}
+.ksjm-btn-primary:hover {
+  background: var(--ksjm-indigo-dark);
+}
+.ksjm-btn-sec {
+  background: var(--ksjm-white);
+  color: var(--ksjm-indigo);
+  border: 1.5px solid #C4B5FD;
+  border-radius: 9px;
+  padding: 8px 13px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+.ksjm-btn-sec:hover {
+  background: var(--ksjm-indigo-soft);
+}
+
+/* Lead-Free Ballast Physics Section */
+.ksjm-ballast-panel {
+  background: var(--ksjm-white);
+  border: 1px solid var(--ksjm-line);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+  margin-bottom: 28px;
+}
+.ksjm-ballast-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.ksjm-ballast-head h2 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--ksjm-ink);
+}
+.ksjm-ballast-head p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ksjm-muted);
+  max-width: 760px;
+}
+.ksjm-ballast-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  gap: 20px;
+  margin-bottom: 18px;
+  align-items: start;
+}
+.ksjm-spheres-box {
+  background: var(--ksjm-bg);
+  border: 1px solid var(--ksjm-line);
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 16px;
+}
+#ksjm-spheres-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.ksjm-eu-banner {
+  border-radius: 12px;
+  padding: 13px 16px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.ksjm-eu-banner--ok {
+  background: var(--ksjm-teal-soft);
+  border: 1px solid #99F6E4;
+  color: #115E59;
+}
+.ksjm-eu-banner--warn {
+  background: var(--ksjm-red-soft);
+  border: 1px solid #FECACA;
+  color: #991B1B;
+}
+
+/* Tables */
+.ksjm-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--ksjm-line);
+  border-radius: 12px;
+  background: var(--ksjm-white);
+}
+.ksjm-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  min-width: 680px;
+}
+.ksjm-table th {
+  text-align: left;
+  padding: 11px 13px;
+  background: #F1F5F9;
+  color: var(--ksjm-ink);
+  font-weight: 700;
+  border-bottom: 1px solid var(--ksjm-line);
+}
+.ksjm-table td {
+  padding: 10px 13px;
+  border-bottom: 1px solid #F1F5F9;
+  color: var(--ksjm-ink);
+  vertical-align: top;
+}
+.ksjm-table tr.is-selected td {
+  background: #F5F3FF;
+  font-weight: 600;
+}
+.ksjm-badge-ok {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  background: #DCFCE7;
+  color: #166534;
+}
+.ksjm-badge-warn {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  background: #FEE2E2;
+  color: #991B1B;
+}
+.ksjm-mold-note {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #F8FAFC;
+  border: 1px solid var(--ksjm-line);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ksjm-muted);
+}
+
+/* SEO Section */
+.ksjm-seo-sec {
+  padding: 40px 0 56px;
+  background: var(--ksjm-white);
+  border-top: 1px solid var(--ksjm-line);
+}
+.ksjm-seo-sec h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--ksjm-ink);
+}
+.ksjm-seo-sec > .ksjm-wrap > p {
+  margin: 0 0 18px;
+  color: var(--ksjm-muted);
+  font-size: 14.5px;
+}
+.ksjm-disclaimer {
+  margin-top: 18px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ksjm-muted);
+  padding: 14px 16px;
+  background: var(--ksjm-bg);
+  border-radius: 10px;
+  border: 1px solid var(--ksjm-line);
+}
+
+/* Toast */
+.ksjm-toast {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  background: #0F172A;
+  color: #FFFFFF;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.25);
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+  transition: all 0.2s ease;
+  z-index: 9999;
+}
+.ksjm-toast.is-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 960px) {
+  .ksjm-workbench,
+  .ksjm-ballast-controls {
+    grid-template-columns: 1fr;
+  }
+  .ksjm-hero-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .ksjm-hero {
+    padding: 36px 0 32px;
+  }
+  .ksjm-stat {
+    padding: 10px 12px;
+  }
+  .ksjm-stat strong {
+    font-size: 14.5px;
+    line-height: 1.25;
+  }
+  .ksjm-kpi-row,
+  .ksjm-sku-grid {
+    grid-template-columns: 1fr;
+  }
+  .ksjm-seg-grid--3 {
+    grid-template-columns: 1fr;
+  }
+  .ksjm-card,
+  .ksjm-ballast-panel {
+    padding: 16px;
+  }
+}

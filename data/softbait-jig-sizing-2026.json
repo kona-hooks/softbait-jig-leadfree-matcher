@@ -1,0 +1,78 @@
+{
+  "standard": "QB/T 2927.1-2025",
+  "exit_rule": "25-30% front-third (vorderes Drittel)",
+  "items": [
+    {
+      "bracket_cm": "5.0-7.0",
+      "bracket_in": "2.0-2.8",
+      "exit_zone_cm": "1.3-2.1",
+      "target_species": "Perch / Barsch / AJI / Crappie",
+      "jig_size": "#2 - #1",
+      "ewg_size": "#2 - 1/0",
+      "stinger_treble": "None",
+      "kona_skus": "L50301, L51501",
+      "primary_url": "https://www.konacn.com/products/jig-head-hooks/",
+      "utm_lab_note": "L51501: 17.95 kgf @ 3/0# (n=1, GB/T 228.1-2021)"
+    },
+    {
+      "bracket_cm": "7.5-9.0",
+      "bracket_in": "3.0-3.5",
+      "exit_zone_cm": "1.9-2.7",
+      "target_species": "Perch / Finesse Zander / Bass",
+      "jig_size": "#1 - 2/0",
+      "ewg_size": "1/0 - 2/0",
+      "stinger_treble": "Optional #10 - #12",
+      "kona_skus": "L51501, L50201, L40601",
+      "primary_url": "https://www.konacn.com/products/l50201-90-degree-jig-hook/",
+      "utm_lab_note": "L51501: 17.95 kgf @ 3/0# (n=1, GB/T 228.1-2021)"
+    },
+    {
+      "bracket_cm": "9.5-11.5",
+      "bracket_in": "3.7-4.5",
+      "exit_zone_cm": "2.4-3.5",
+      "target_species": "Zander / Largemouth Bass",
+      "jig_size": "3/0 - 4/0",
+      "ewg_size": "3/0 - 4/0",
+      "stinger_treble": "Optional #8 (L20101)",
+      "kona_skus": "L50201, L41101, L20101",
+      "primary_url": "https://www.konacn.com/products/l50201-90-degree-jig-hook/",
+      "utm_lab_note": "L41101: 30.60 kgf @ 2/0# (n=1); L20101: 19.22 kgf @ 2# (n=3)"
+    },
+    {
+      "bracket_cm": "12.0-14.5",
+      "bracket_in": "4.7-5.7",
+      "exit_zone_cm": "3.0-4.4",
+      "target_species": "Zander / Pike / Swimbait",
+      "jig_size": "4/0 - 5/0",
+      "ewg_size": "4/0 - 5/0",
+      "stinger_treble": "1x #8 - #6 (L20001)",
+      "kona_skus": "L50201, L41101, L20001",
+      "primary_url": "https://www.konacn.com/products/l41101-ewg-worm-hook/",
+      "utm_lab_note": "L41101: 30.60 kgf @ 2/0# (n=1); L20001: 23.97 kgf @ 2# (n=3)"
+    },
+    {
+      "bracket_cm": "15.0-18.5",
+      "bracket_in": "5.9-7.3",
+      "exit_zone_cm": "3.8-5.6",
+      "target_species": "Pike / Hecht / Inshore",
+      "jig_size": "5/0 - 6/0",
+      "ewg_size": "5/0 - 6/0",
+      "stinger_treble": "1x #4 - #2 (L20001)",
+      "kona_skus": "L50201, L41101, L20001",
+      "primary_url": "https://www.konacn.com/products/l50201-90-degree-jig-hook/",
+      "utm_lab_note": "L20001: 23.97 kgf @ 2# (n=3, GB/T 228.1-2021)"
+    },
+    {
+      "bracket_cm": "19.0-22.0",
+      "bracket_in": "7.5-8.7",
+      "exit_zone_cm": "4.8-6.6",
+      "target_species": "Big Bait Pike / Muskie",
+      "jig_size": "7/0 - 8/0",
+      "ewg_size": "7/0 - 10/0",
+      "stinger_treble": "1-2x #2 - 1/0 (L20001)",
+      "kona_skus": "L52601, L43201, L20001",
+      "primary_url": "https://www.konacn.com/products/jig-head-hooks/",
+      "utm_lab_note": "L20001: 23.97 kgf @ 2# (n=3, GB/T 228.1-2021)"
+    }
+  ]
+}

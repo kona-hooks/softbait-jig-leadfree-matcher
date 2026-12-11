@@ -1,0 +1,61 @@
+{
+  "regulation": "EU 2026/2501",
+  "bare_steel_hooks_exempt": true,
+  "powder_coat_window_f": "350-400 F (10-20 min fluid bed)",
+  "materials": [
+    {
+      "id": "tungsten",
+      "material": "Sintered Tungsten (W-Ni-Fe ~95-97%)",
+      "density_g_cm3": 18.0,
+      "melting_point_c": 3422,
+      "eu_2026_2501_compliant": true,
+      "eu_cutoff": "Compliant (No Ban)",
+      "do_it_mold_fit": "Sintered/Brazed only (cannot pour in aluminum Do-It molds)"
+    },
+    {
+      "id": "lead",
+      "material": "Lead (Pb Baseline)",
+      "density_g_cm3": 11.34,
+      "melting_point_c": 327.5,
+      "eu_2026_2501_compliant": false,
+      "eu_cutoff": "2029-12-03 (<=50g) / 2031-12-03 (>50g-1kg); 2027-06-03 retail/drop-off",
+      "do_it_mold_fit": "Aluminum Do-It mold pourable (EU restricted)"
+    },
+    {
+      "id": "bismuth",
+      "material": "Bismuth / Bi-Sn Alloy",
+      "density_g_cm3": 9.78,
+      "melting_point_c": 271.4,
+      "eu_2026_2501_compliant": true,
+      "eu_cutoff": "Compliant (No Ban)",
+      "do_it_mold_fit": "Do-It aluminum mold pourable (preheat mold + oil-free degreased hook)"
+    },
+    {
+      "id": "steel",
+      "material": "Carbon / Stainless Steel",
+      "density_g_cm3": 7.85,
+      "melting_point_c": 1480,
+      "eu_2026_2501_compliant": true,
+      "eu_cutoff": "Compliant (No Ban)",
+      "do_it_mold_fit": "Machined / Stamped (Cheburashka & drop-shot weights)"
+    },
+    {
+      "id": "tin",
+      "material": "Tin (Sn)",
+      "density_g_cm3": 7.31,
+      "melting_point_c": 231.9,
+      "eu_2026_2501_compliant": true,
+      "eu_cutoff": "Compliant (No Ban)",
+      "do_it_mold_fit": "Do-It aluminum mold pourable (soft finesse jigs)"
+    },
+    {
+      "id": "zinc",
+      "material": "Zinc (Zn)",
+      "density_g_cm3": 7.14,
+      "melting_point_c": 419.5,
+      "eu_2026_2501_compliant": true,
+      "eu_cutoff": "Compliant (No Ban)",
+      "do_it_mold_fit": "Die-cast / high-temp mold (higher melt temp & shrinkage)"
+    }
+  ]
+}

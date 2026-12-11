@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "KONA Softbait, Jig Head & Lead-Free Ballast Visual Matcher & Open Dataset"
+message: "If you use this sizing matrix or EU 2026/2501 lead-free ballast physics dataset, please cite it as below."
+type: software
+authors:
+  - name: "JiangXi KONA Industrial Co., Ltd."
+version: "1.0.0"
+date-released: "2026-12-11"
+url: "https://github.com/kona-hooks/softbait-jig-leadfree-matcher"
+license: "MIT"

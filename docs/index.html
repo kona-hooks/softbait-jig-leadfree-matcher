@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" data-kona-home-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Softbait, Jig Head &amp; Lead-Free Ballast Visual Matcher | KONA Open Source</title>
+<meta name="description" content="Open-source softbait (5-22 cm) jig head, EWG offset, and stinger treble matcher with live 25-30% exit-point SVG blueprint and EU 2026/2501 lead-free tungsten/bismuth/steel sphere diameter calculator.">
+<link rel="canonical" href="https://www.konacn.com/tools/softbait-jig-matcher/">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="gh-nav">
+  <div class="gh-nav-inner">
+    <a class="gh-brand" href="./">KONA Softbait &amp; Lead-Free Matcher (Open Source)</a>
+    <div class="gh-links">
+      <a href="https://www.konacn.com/tools/softbait-jig-matcher/" target="_blank" rel="noopener">Official 6-Lang Tool ↗</a>
+      <a href="https://github.com/kona-hooks/softbait-jig-leadfree-matcher" target="_blank" rel="noopener">GitHub Repo</a>
+      <a href="https://www.konacn.com/products/" target="_blank" rel="noopener">2026 Catalog</a>
+      <button id="gh-lang-toggle" class="gh-lang-btn" type="button">EN / 中文 / DE</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="ksjm-hero">
+    <div class="ksjm-wrap">
+      <span class="ksjm-eyebrow">OPEN-SOURCE VISUAL RIG &amp; LEAD-FREE PHYSICS · QB/T 2927.1-2025</span>
+      <h1 id="gh-h1">Softbait, Jig Head &amp; Lead-Free Ballast Visual Matcher</h1>
+      <p class="ksjm-hero-lead">Match softbait length (5–22 cm), body profile, and rig style to the exact 25–30% exit zone (vorderes Drittel), KONA 2026 catalog hook SKU, stinger treble, and EU 2026/2501 lead-free ballast sphere diameter (Tungsten, Bismuth, Steel, Tin, Zinc vs. Lead).</p>
+      <div class="ksjm-hero-stats">
+        <div class="ksjm-stat"><strong>5–22 cm Live SVG</strong><span>25–30% ideal exit-point blueprint</span></div>
+        <div class="ksjm-stat"><strong>6 Ballast Materials</strong><span>Exact sphere Ø &amp; volume vs. Lead</span></div>
+        <div class="ksjm-stat"><strong>EU 2026/2501 Ready</strong><span>2027 / 2029 / 2031 cutoff tracker</span></div>
+        <div class="ksjm-stat"><strong>Do-It Mold Notes</strong><span>90° leg fit &amp; 350–400 °F powder coat</span></div>
+      </div>
+    </div>
+  </section>
+  <section class="ksjm-main">
+    <div class="ksjm-wrap">
+      <div class="ksjm-workbench">
+        <div class="ksjm-card">
+          <h2 class="ksjm-card-title">Softbait &amp; Rig Parameters</h2>
+          <div class="ksjm-field">
+            <div class="ksjm-label-row"><span class="ksjm-label">Softbait Length</span><span class="ksjm-val-pill" id="ksjm-len-val">10.0 cm / 3.9"</span></div>
+            <input id="ksjm-len-slider" class="ksjm-range" type="range" min="5" max="22" step="0.5" value="10" aria-label="Softbait length cm">
+            <div class="ksjm-presets">
+              <button type="button" class="ksjm-chip" data-preset-len="6">6 cm · Barsch/AJI</button>
+              <button type="button" class="ksjm-chip" data-preset-len="8">8 cm · Perch</button>
+              <button type="button" class="ksjm-chip is-active" data-preset-len="10">10 cm · Zander/Bass</button>
+              <button type="button" class="ksjm-chip" data-preset-len="12.5">12.5 cm · Shad</button>
+              <button type="button" class="ksjm-chip" data-preset-len="16">16 cm · Pike/Hecht</button>
+              <button type="button" class="ksjm-chip" data-preset-len="20">20 cm · Big Bait</button>
+            </div>
+          </div>
+          <div class="ksjm-field">
+            <div class="ksjm-label-row"><span class="ksjm-label">Body Profile</span></div>
+            <div class="ksjm-seg-grid">
+              <button type="button" class="ksjm-seg is-active" data-profile="slim">Slim Shad<small>Paddle / Pin Tail</small></button>
+              <button type="button" class="ksjm-seg" data-profile="fat">Fat Shad / Kopyto<small>Tall Body · Wide Gap</small></button>
+              <button type="button" class="ksjm-seg" data-profile="worm">Stickbait / Worm<small>Senko / Finesse</small></button>
+              <button type="button" class="ksjm-seg" data-profile="craw">Craw / Creature<small>Ned / Flipping</small></button>
+            </div>
+          </div>
+          <div class="ksjm-field">
+            <div class="ksjm-label-row"><span class="ksjm-label">Rig System</span></div>
+            <div class="ksjm-seg-grid">
+              <button type="button" class="ksjm-seg is-active" data-rig="jig90">90° Jig Head<small>Do-It / Tungsten / Lead</small></button>
+              <button type="button" class="ksjm-seg" data-rig="ewg">Texas / EWG Offset<small>Weedless Heavy Cover</small></button>
+              <button type="button" class="ksjm-seg" data-rig="cheb">Cheburashka<small>Articulated Lead-Free</small></button>
+              <button type="button" class="ksjm-seg" data-rig="wacky">Wacky / Drop Shot<small>Finesse Presentation</small></button>
+            </div>
+          </div>
+          <div class="ksjm-field">
+            <div class="ksjm-label-row"><span class="ksjm-label">Target Wire Strength</span></div>
+            <div class="ksjm-seg-grid ksjm-seg-grid--3">
+              <button type="button" class="ksjm-seg" data-wire="1x">1X Light<small>Barsch / AJI</small></button>
+              <button type="button" class="ksjm-seg is-active" data-wire="2x">2X Medium<small>Zander / Bass</small></button>
+              <button type="button" class="ksjm-seg" data-wire="3x">3X Heavy<small>Pike / Inshore</small></button>
+            </div>
+          </div>
+        </div>
+        <div class="ksjm-card">
+          <div class="ksjm-blueprint-box">
+            <div class="ksjm-bp-head">
+              <span id="ksjm-bp-title">Live Rig Blueprint · 10.0 cm</span>
+              <span class="ksjm-bp-badge" id="ksjm-bp-exit">Exit Zone: 2.5–3.0 cm (25–30%)</span>
+            </div>
+            <svg id="ksjm-svg" viewBox="0 0 720 264" role="img" aria-label="Softbait and hook exit-point engineering blueprint"></svg>
+            <div class="ksjm-bp-legend">
+              <span><i class="ksjm-dot" style="background:#2DD4BF"></i>25–30% Exit Zone</span>
+              <span><i class="ksjm-dot" style="background:#6366F1"></i>Selected Ballast Head</span>
+              <span><i class="ksjm-dot" style="background:#94A3B8"></i>Lead Baseline Ø</span>
+              <span><i class="ksjm-dot" style="background:#FBBF24"></i>Stinger Treble (≥10 cm)</span>
+            </div>
+          </div>
+          <div class="ksjm-kpi-row">
+            <div class="ksjm-kpi"><span>Hook Size</span><strong id="ksjm-kpi-hook">3/0 – 4/0</strong><small>KONA 2026 Baseline</small></div>
+            <div class="ksjm-kpi"><span>Exit Zone (25–30%)</span><strong id="ksjm-kpi-exit">2.5 – 3.0 cm</strong><small>Natural tail fold</small></div>
+            <div class="ksjm-kpi"><span>Stinger Treble</span><strong id="ksjm-kpi-stinger">Optional: #8</strong><small>Rear-third hook-up</small></div>
+          </div>
+          <div id="ksjm-alert-box"></div>
+          <div id="ksjm-sku-box" class="ksjm-sku-grid"></div>
+        </div>
+      </div>
+
+      <div class="ksjm-ballast-panel" id="lead-free-ballast">
+        <div class="ksjm-ballast-head">
+          <div>
+            <h2>Lead-Free Ballast Physics &amp; EU 2026/2501 Compliance Comparator</h2>
+            <p>Compare exact spherical head diameter (mm) and volume change against Lead (11.34 g/cm³) from 1 g to 60 g.</p>
+          </div>
+          <button type="button" class="ksjm-btn-sec" id="ksjm-copy-top">Copy OEM Rig Spec</button>
+        </div>
+        <div class="ksjm-ballast-controls">
+          <div>
+            <div class="ksjm-label-row"><span class="ksjm-label">Target Jig / Sinker Weight</span><span class="ksjm-val-pill" id="ksjm-wt-val">14 g / 0.49 oz</span></div>
+            <input id="ksjm-wt-slider" class="ksjm-range" type="range" min="1" max="60" step="1" value="14" aria-label="Jig weight in grams">
+            <div class="ksjm-presets">
+              <button type="button" class="ksjm-chip" data-preset-wt="3.5">3.5g (1/8oz)</button>
+              <button type="button" class="ksjm-chip" data-preset-wt="7">7g (1/4oz)</button>
+              <button type="button" class="ksjm-chip" data-preset-wt="10">10g (3/8oz)</button>
+              <button type="button" class="ksjm-chip is-active" data-preset-wt="14">14g (1/2oz)</button>
+              <button type="button" class="ksjm-chip" data-preset-wt="21">21g (3/4oz)</button>
+              <button type="button" class="ksjm-chip" data-preset-wt="28">28g (1oz)</button>
+              <button type="button" class="ksjm-chip" data-preset-wt="50">50g</button>
+              <button type="button" class="ksjm-chip" data-preset-wt="60">60g</button>
+            </div>
+          </div>
+          <div>
+            <div class="ksjm-label-row"><span class="ksjm-label">Select Ballast Material</span></div>
+            <div class="ksjm-presets">
+              <button type="button" class="ksjm-chip is-active" data-mat="tungsten">Tungsten (18.0)</button>
+              <button type="button" class="ksjm-chip" data-mat="lead">Lead (11.34)</button>
+              <button type="button" class="ksjm-chip" data-mat="bismuth">Bismuth (9.78)</button>
+              <button type="button" class="ksjm-chip" data-mat="steel">Steel (7.85)</button>
+              <button type="button" class="ksjm-chip" data-mat="tin">Tin (7.31)</button>
+              <button type="button" class="ksjm-chip" data-mat="zinc">Zinc (7.14)</button>
+            </div>
+          </div>
+        </div>
+        <div class="ksjm-spheres-box"><svg id="ksjm-spheres-svg" viewBox="0 0 720 122" role="img" aria-label="Scaled lead-free ballast sphere diameter comparison"></svg></div>
+        <div id="ksjm-eu-banner" class="ksjm-eu-banner ksjm-eu-banner--ok"></div>
+        <div class="ksjm-table-wrap">
+          <table class="ksjm-table">
+            <thead><tr><th>Ballast Material</th><th>Density</th><th>Sphere Ø (vs. Lead)</th><th>Volume (vs. Lead)</th><th>EU 2026/2501</th><th>Do-It Mold &amp; Production Fit</th></tr></thead>
+            <tbody id="ksjm-ballast-tbody"></tbody>
+          </table>
+        </div>
+        <div class="ksjm-mold-note">OEM Pouring &amp; Powder-Coat Engineering Note: Pure Tungsten (~3,422 °C / 6,192 °F) cannot be poured in aluminum Do-It molds (requires sintered heads). Bismuth / Bi-Sn (~271 °C / 520 °F) pours cleanly in preheated aluminum molds when hooks are oil-free degreased (e.g., KONA L50201). Standard epoxy powder-coat curing at 350–400 °F (10–20 min fluid bed) preserves high-carbon hook temper.</div>
+      </div>
+    </div>
+  </section>
+  <section class="ksjm-seo-sec">
+    <div class="ksjm-wrap">
+      <h2>Softbait Length to Jig Head, EWG &amp; Stinger Reference Matrix</h2>
+      <p>Standardized sizing baseline based on the 25–30% front-third exit rule (vorderes Drittel).</p>
+      <div class="ksjm-table-wrap">
+        <table class="ksjm-table">
+          <thead><tr><th>Softbait Length</th><th>Target Species</th><th>Jig Head Size</th><th>EWG Offset Size</th><th>Stinger Treble</th><th>KONA 2026 SKUs</th></tr></thead>
+          <tbody><tr><td><strong>5.0-7.0 cm (2.0-2.8")</strong></td><td>Perch / Barsch / AJI / Crappie</td><td>#2 - #1</td><td>#2 - 1/0</td><td>None</td><td><code>L50301, L51501</code></td></tr><tr><td><strong>7.5-9.0 cm (3.0-3.5")</strong></td><td>Perch / Finesse Zander / Bass</td><td>#1 - 2/0</td><td>1/0 - 2/0</td><td>Optional #10 - #12</td><td><code>L51501, L50201, L40601</code></td></tr><tr><td><strong>9.5-11.5 cm (3.7-4.5")</strong></td><td>Zander / Largemouth Bass</td><td>3/0 - 4/0</td><td>3/0 - 4/0</td><td>Optional #8 (L20101)</td><td><code>L50201, L41101, L20101</code></td></tr><tr><td><strong>12.0-14.5 cm (4.7-5.7")</strong></td><td>Zander / Pike / Swimbait</td><td>4/0 - 5/0</td><td>4/0 - 5/0</td><td>1x #8 - #6 (L20001)</td><td><code>L50201, L41101, L20001</code></td></tr><tr><td><strong>15.0-18.5 cm (5.9-7.3")</strong></td><td>Pike / Hecht / Inshore</td><td>5/0 - 6/0</td><td>5/0 - 6/0</td><td>1x #4 - #2 (L20001)</td><td><code>L50201, L41101, L20001</code></td></tr><tr><td><strong>19.0-22.0 cm (7.5-8.7")</strong></td><td>Big Bait Pike / Muskie</td><td>7/0 - 8/0</td><td>7/0 - 10/0</td><td>1-2x #2 - 1/0 (L20001)</td><td><code>L52601, L43201, L20001</code></td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="gh-footer">
+  <div class="ksjm-wrap">JiangXi KONA Industrial Co., Ltd. (QB/T 2927.1-2025) · <a href="https://www.konacn.com/tools/softbait-jig-matcher/">Official 6-Language Tool</a> · <a href="https://github.com/kona-hooks">KONA Open Source</a></div>
+</footer>
+<div id="ksjm-toast" class="ksjm-toast" role="status" aria-live="polite"></div>
+<script src="./app.js" defer></script>
+</body>
+</html>
